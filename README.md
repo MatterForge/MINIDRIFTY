@@ -1,7 +1,7 @@
 # MINIDRIFTY
 
 ### Created By: The Matter Forge
-#### **Date:** 12/2023
+#### PROJECT PERIOD: 09/2023 - 12/2023
 
   <img src="photos/showcase.jpg" width="35%" />
   <img src="photos/showcasenotop.jpg" width="35%" />
