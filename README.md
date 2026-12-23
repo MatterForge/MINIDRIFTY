@@ -1,4 +1,4 @@
-# MINIDRIFTY MK1
+# MINIDRIFTY
 
 ### Created By: The Matter Forge
 #### **Date:** 12/2023
